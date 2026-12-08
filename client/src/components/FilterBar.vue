@@ -102,16 +102,16 @@ export default {
 
 <style scoped>
 .filters-bar {
-  background: #f8fafc;
+  background: var(--color-surface, #ffffff);
   border-bottom: 1px solid #e2e8f0;
   padding: 0.75rem 0;
   position: sticky;
-  top: 70px;
+  top: var(--topbar-height, 64px);
   z-index: 90;
 }
 
 .filters-container {
-  max-width: 1600px;
+  max-width: 1440px;
   margin: 0 auto;
   padding: 0 2rem;
   display: flex;
@@ -121,9 +121,21 @@ export default {
 
 .filters-grid {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 1rem;
+  gap: 0.75rem 1rem;
   flex: 1;
+}
+
+@media (max-width: 640px) {
+  /* Filters wrap to several rows on phones, so pinning them would hide too much of the page */
+  .filters-bar {
+    position: static;
+  }
+
+  .filters-container {
+    padding: 0 1rem;
+  }
 }
 
 .filter-group {

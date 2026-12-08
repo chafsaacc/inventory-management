@@ -5,6 +5,10 @@ export default {
     inventory: 'Inventory',
     orders: 'Orders',
     finance: 'Finance',
+    restocking: 'Restocking',
+    reports: 'Reports',
+    collapse: 'Collapse',
+    expand: 'Expand sidebar',
     demandForecast: 'Demand Forecast',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
@@ -126,6 +130,12 @@ export default {
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
+    },
+    submittedOrders: {
+      title: 'Submitted Orders',
+      submitted: 'Submitted',
+      leadTime: 'Lead Time',
+      status: 'Submitted'
     }
   },
 
@@ -185,6 +195,41 @@ export default {
       change: 'Change',
       trend: 'Trend',
       period: 'Period'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan restocking orders from the demand forecast within your budget',
+    budget: {
+      title: 'Available Budget',
+      fullRestock: 'Full restock'
+    },
+    stats: {
+      itemsToRestock: 'Items to Restock',
+      orderTotal: 'Order Total',
+      remainingBudget: 'Remaining Budget',
+      leadTime: 'Delivery Lead Time'
+    },
+    recommended: 'Recommended Items',
+    placeOrder: 'Place Order',
+    placingOrder: 'Placing Order...',
+    orderPlaced: 'Order {orderNumber} placed. Expected delivery in {days} days.',
+    orderFailed: 'Failed to place order',
+    viewOrders: 'View in Orders',
+    empty: 'Increase the budget to see restocking recommendations.',
+    days: '{count} days',
+    table: {
+      sku: 'SKU',
+      itemName: 'Item Name',
+      trend: 'Trend',
+      forecast: 'Forecast',
+      onHand: 'On Hand',
+      quantity: 'Order Qty',
+      unitCost: 'Unit Cost',
+      lineCost: 'Line Cost',
+      leadTime: 'Lead Time'
     }
   },
 
