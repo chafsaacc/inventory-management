@@ -5,6 +5,10 @@ export default {
     inventory: '在庫',
     orders: '注文',
     finance: '財務',
+    restocking: '補充発注',
+    reports: 'レポート',
+    collapse: '折りたたむ',
+    expand: 'サイドバーを展開',
     demandForecast: '需要予測',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
@@ -126,6 +130,12 @@ export default {
       status: 'ステータス',
       expectedDelivery: '予定配達日',
       actualDelivery: '実際の配達日'
+    },
+    submittedOrders: {
+      title: '送信済み発注',
+      submitted: '送信日',
+      leadTime: '納期',
+      status: '送信済み'
     }
   },
 
@@ -185,6 +195,41 @@ export default {
       change: '変化',
       trend: 'トレンド',
       period: '期間'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '予算内で需要予測に基づく補充発注を計画します',
+    budget: {
+      title: '利用可能な予算',
+      fullRestock: '全量補充'
+    },
+    stats: {
+      itemsToRestock: '補充品目数',
+      orderTotal: '発注合計',
+      remainingBudget: '残り予算',
+      leadTime: '配送リードタイム'
+    },
+    recommended: '推奨品目',
+    placeOrder: '発注する',
+    placingOrder: '発注中...',
+    orderPlaced: '発注 {orderNumber} を送信しました。{days}日後に納品予定です。',
+    orderFailed: '発注に失敗しました',
+    viewOrders: '注文で表示',
+    empty: '予算を増やすと補充の推奨が表示されます。',
+    days: '{count}日',
+    table: {
+      sku: 'SKU',
+      itemName: '品名',
+      trend: '傾向',
+      forecast: '予測',
+      onHand: '在庫数',
+      quantity: '発注数',
+      unitCost: '単価',
+      lineCost: '小計',
+      leadTime: '納期'
     }
   },
 
@@ -328,6 +373,13 @@ export default {
 
   // Product Names
   productNames: {
+    'Industrial Widget Type A': '産業用ウィジェット タイプA',
+    'Steel Bearing Assembly': 'スチールベアリングアセンブリ',
+    'High-Temperature Gasket': '耐熱ガスケット',
+    'Electric Motor 5HP': '電動モーター 5HP',
+    'Oil Filter Cartridge': 'オイルフィルターカートリッジ',
+    'Pressure Relief Valve': '圧力逃し弁',
+    'Logic Controller Board': 'ロジックコントローラーボード',
     'Single Layer PCB Assembly': '単層PCB組立',
     'Dual Layer PCB Assembly': '二層PCB組立',
     'Multi Layer PCB Assembly': '多層PCB組立',

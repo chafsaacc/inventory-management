@@ -1,0 +1,11 @@
+[
+  {"sku": "WDG-001", "unit_cost": 42.5, "lead_time_days": 7, "supplier": "Apex Industrial Supply"},
+  {"sku": "BRG-102", "unit_cost": 68.0, "lead_time_days": 10, "supplier": "Precision Bearings Co."},
+  {"sku": "GSK-203", "unit_cost": 8.75, "lead_time_days": 5, "supplier": "SealTech Components"},
+  {"sku": "MTR-304", "unit_cost": 425.0, "lead_time_days": 21, "supplier": "Volt Motion Systems"},
+  {"sku": "FLT-405", "unit_cost": 12.4, "lead_time_days": 4, "supplier": "FlowGuard Filtration"},
+  {"sku": "VLV-506", "unit_cost": 96.0, "lead_time_days": 14, "supplier": "Pressure Dynamics Ltd."},
+  {"sku": "PSU-501", "unit_cost": 18.99, "lead_time_days": 6, "supplier": "Volt Motion Systems"},
+  {"sku": "SNR-420", "unit_cost": 34.25, "lead_time_days": 9, "supplier": "SenseCore Electronics"},
+  {"sku": "CTL-330", "unit_cost": 189.0, "lead_time_days": 18, "supplier": "Logic Works Manufacturing"}
+]
